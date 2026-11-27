@@ -1,4 +1,4 @@
-::kind(catasto, version: "1.0.0")
+::kind(catasto, version: "0.1.0")
 ::upstream(
   commonfiles:  catasto.git("https://github.com/tomet-lang/commonfiles.git", rev: main, root: base)
   vocabularies: catasto.git("https://github.com/tomet-lang/vocabularies.git", rev: main, root: vocabularies)
@@ -18,10 +18,10 @@
 "tmtroot/dev/howto/nix.tmt":               catasto.upstream(commonfiles, path: "tmtroot/dev/howto/nix.tmt")
 
 // --- Schema ---
-"tmtroot/schema/writ@1.0.0.vocabulary.tmt":    catasto.upstream(vocabularies, path: "writ/writ@1.0.0.vocabulary.tmt")
-"tmtroot/schema/rust@1.0.0.vocabulary.tmt":    catasto.upstream(vocabularies, path: "rust/rust@1.0.0.vocabulary.tmt")
-"tmtroot/schema/catasto@1.0.0.vocabulary.tmt": catasto.upstream(fs_catasto, path: "catasto@1.0.0.vocabulary.tmt")
-"tmtroot/schema/catasto@1.0.0.blueprint.ctmt": catasto.upstream(fs_catasto, path: "catasto@1.0.0.blueprint.ctmt")
+"tmtroot/schema/writ@0.1.0.vocabulary.tmt":    catasto.upstream(vocabularies, path: "writ/writ@0.1.0.vocabulary.tmt")
+"tmtroot/schema/rust@0.1.0.vocabulary.tmt":    catasto.upstream(vocabularies, path: "rust/rust@0.1.0.vocabulary.tmt")
+"tmtroot/schema/catasto@0.1.0.vocabulary.tmt": catasto.upstream(fs_catasto, path: "catasto@0.1.0.vocabulary.tmt")
+"tmtroot/schema/catasto@0.1.0.blueprint.ctmt": catasto.upstream(fs_catasto, path: "catasto@0.1.0.blueprint.ctmt")
 
 // --- Environment ---
 ".editorconfig":  catasto.upstream(commonfiles, path: ".editorconfig")
@@ -34,9 +34,3 @@
 ".github/workflows/nix-ci.yml": catasto.upstream(commonfiles, path: ".github/workflows/nix-ci.yml")
 ".github/workflows/pages.yml":  catasto.upstream(commonfiles, path: ".github/workflows/pages.yml")
 "nix/formatter.nix":            catasto.upstream(commonfiles, path: "nix/formatter.nix")
-
-// The editor extensions are published on their own, so each carries the licenses.
-"editors/vscode/LICENSE-APACHE": catasto.upstream(commonfiles, path: "LICENSE-APACHE")
-"editors/vscode/LICENSE-MIT":    catasto.upstream(commonfiles, path: "LICENSE-MIT")
-"editors/zed/LICENSE-APACHE":    catasto.upstream(commonfiles, path: "LICENSE-APACHE")
-"editors/zed/LICENSE-MIT":       catasto.upstream(commonfiles, path: "LICENSE-MIT")
