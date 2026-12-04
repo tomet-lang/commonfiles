@@ -1,4 +1,4 @@
-<!-- Generated from .tomet/readme.tmt. Edit that, then `tomet export .`. -->
+<!-- Generated from .tomet/readme.tmt. Edit that, then `tomet-convert .`. -->
 
 # Common Files
 
