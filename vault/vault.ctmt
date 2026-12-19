@@ -1,16 +1,7 @@
-::kind(config)
+::kind(vault)
 ::id(config-vault)
 ::macro(
-  copyright:    "(C) 2026 Tomet Projects"
   generated_by: @comment[ Generated from $(1). Edit that, then `tomet-convert .`. ]
-)
-::vocabulary(
-  @file(tmtroot/schema/catasto@0.1.0.vocabulary.tmt)
-  @file(tmtroot/schema/rust@0.1.0.vocabulary.tmt)
-  @file(tmtroot/schema/writ@0.1.0.vocabulary.tmt)
-)
-::blueprint(
-  catasto: @file(tmtroot/schema/catasto@0.1.0.blueprint.ctmt)
 )
 ::format(
   meta: (always_newline: true)
@@ -19,13 +10,9 @@
     blank_before: true
     blank_after: true
   )
-  map: (
-    align_values: true
-    collapse_closing_parens: true
-    multiline_comma: never
-  )
   list:        (multiline.style.content: "box")
   code:        (fence.lines: "marked")
+  map:         (align_values: true, collapse_closing_parens: true)
   declaration: (blank_after: true, blank_between: false)
   element: (
     table:   (adjust_width: auto, max_col_width: 50)
@@ -34,5 +21,5 @@
     callout: (style: (content: block))
 ))
 ::workspace(
-  ignore: ("tmtroot/generated")
+  ignore: ()
 )
